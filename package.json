@@ -1,0 +1,1 @@
+{"description":"Emberfin Cove — Mina and the Festival Leviathan. A make.fun fishing game entry.","name":"emberfin-cove-fishing","private":true,"scripts":{"serve":"node serve.ts","test":"node tests/wintest.mjs"},"type":"module"}
