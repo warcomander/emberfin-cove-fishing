@@ -91,11 +91,11 @@ function drawUnderwater(ctx,st,t,phase){
     ctx.fillStyle=rg; ctx.beginPath(); ctx.moveTo(x,WATER_Y); ctx.lineTo(x+56,WATER_Y);
     ctx.lineTo(x-30,H); ctx.lineTo(x-110,H); ctx.closePath(); ctx.fill(); }
   // ambient fish silhouettes by depth band
-  for(let i=0;i<9;i++){ const depth=0.18+(i%3)*0.26;
+  for(let i=0;i<15;i++){ const depth=0.14+(i%4)*0.22;
     const x=((i*317+t/(26+i*4))%(W+240))-120;
-    drawFishSilhouette(ctx,x,WATER_Y+40+depth*(H-WATER_Y-70),54+(i%3)*22,1,t); }
+    drawFishSilhouette(ctx,x,WATER_Y+36+depth*(H-WATER_Y-64),46+(i%3)*24,i%5===4?-1:1,t); }
   // kelp + coral foreground
-  for(let i=0;i<14;i++){ const x=560+i*52, sway=Math.sin(t/800+i*1.7)*9;
+  for(let i=0;i<20;i++){ const x=470+i*42, sway=Math.sin(t/800+i*1.7)*9;
     ctx.strokeStyle=i%3?'rgba(38,120,86,0.85)':'rgba(232,110,90,0.8)';
     ctx.lineWidth=6; ctx.lineCap='round'; ctx.beginPath();
     ctx.moveTo(x,H); ctx.quadraticCurveTo(x+sway,H-58,x+sway*1.7,H-104-(i%4)*16); ctx.stroke(); }

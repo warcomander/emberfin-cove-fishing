@@ -261,7 +261,7 @@ function stageShot(name){
   st.log=logSpec.map(([id,kg,coins])=>{ const species=byId(id);
     return {species,speciesId:id,kg,coins,stars:2,glow:species.glow}; });
   st.basket=st.log.slice(-3); st.coins=342;
-  st.gear={rod:2,reel:2,lure:2,basket:2};
+  st.gear={rod:1,reel:1,lure:2,basket:1};
   if(name==='cover'){ st.hour=18.4; st.spot=1; st.mode='caught';
     const species=byId('koi');
     st.lastCatch={species,speciesId:'koi',kg:6.8,coins:128,stars:3,glow:true,verdict:'PERFECT!'};
@@ -270,7 +270,7 @@ function stageShot(name){
     st.bobber={x:930,y:WATER_Y};
     st.fight=newFight(byId('tuna'),rng);
     Object.assign(st.fight,{y:0.30,zoneY:0.42,progress:0.68,strain:0.62,surging:60000,inside:false});
-    st.zoneWidth=sweetZoneWidth(2); }
+    st.zoneWidth=sweetZoneWidth(1); }
   if(name==='shop'){ st.hour=18.6; st.shop=true; st.mode='idle'; }
   if(name==='night'){ st.hour=21.2; st.spot=2; st.mode='waiting';
     st.bobber={x:1050,y:WATER_Y};
